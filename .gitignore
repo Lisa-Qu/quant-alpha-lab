@@ -1,0 +1,37 @@
+# secrets
+.env
+rdagent/.env
+*.key
+
+# data (downloaded separately, large)
+data/*.tar.gz
+~/.qlib
+
+# qlib / mlflow run artifacts
+mlruns/
+*.pkl
+*.pickle
+
+# rdagent logs
+log/
+rdagent/log/
+*.log
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# os
+.DS_Store
+
+# rdagent runtime artifacts
+rdagent/pickle_cache/
+rdagent/log/
+rdagent/*.log
+rdagent/*.bak
+rdagent/prompt_cache.db
+selector.log
+*.bak
+.DS_Store

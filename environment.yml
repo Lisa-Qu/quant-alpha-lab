@@ -1,0 +1,16 @@
+name: quant
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - pyqlib
+      - rdagent
+      - pandas
+      - numpy
+      - lightgbm
+      - matplotlib
+      - jupyter
+# macOS note: run `brew install libomp` before using LightGBM (OpenMP dependency).
+# RD-Agent additionally requires Docker (Docker Desktop on macOS).
