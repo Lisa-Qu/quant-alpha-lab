@@ -5,7 +5,8 @@ src/handlers/custom_handler.py. Keeping them here (separate from the handler)
 makes the hypotheses auditable and easy to extend.
 
 Qlib operators used:
-    $open/$close/$volume : raw fields (auto adjusted via $factor internally)
+    $open/$close/$volume : adjusted (forward-adjusted) price/volume fields;
+                           raw traded price would be $close/$factor.
     Ref(x, n)            : value n bars ago
     Mean / Std / Corr    : rolling window stats
 """

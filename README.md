@@ -11,7 +11,7 @@ automated factor discovery** on A-share (CSI300) data.
 - **ML modeling**: LightGBM over Alpha158 + 3 original factors.
 - **Quant workflow**: adjusted prices, point-in-time splits, transaction-cost
   backtest, Top-K/Dropout portfolio.
-- **Evaluation**: IC / RankIC / ICIR + annualized return / IR / max drawdown / Sharpe, all out-of-sample.
+- **Evaluation**: IC / RankIC / ICIR + annualized return / IR (information ratio) / max drawdown, all out-of-sample.
 - **AI agent**: RD-Agent (hypothesis → code-gen → sandbox backtest → feedback) auto-discovers factors.
 
 ## Architecture

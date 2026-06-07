@@ -35,3 +35,6 @@ rdagent/prompt_cache.db
 selector.log
 *.bak
 .DS_Store
+
+# generated diagrams (keep local, not in repo)
+*.png
