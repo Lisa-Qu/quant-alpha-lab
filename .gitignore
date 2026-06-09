@@ -38,3 +38,7 @@ selector.log
 
 # generated diagrams (keep local, not in repo)
 *.png
+
+# but DO track diagrams under images/
+!images/
+!images/*.png

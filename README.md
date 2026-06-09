@@ -17,6 +17,17 @@ automated factor discovery** on A-share (CSI300) data.
 ## Architecture
 See [`docs/architecture.md`](docs/architecture.md) for the data-flow diagram and concept map.
 
+**RD-Agent factor-mining cycle** — the agent acts as a quant researcher, iterating
+hypothesis → code → backtest → feedback, with past results fed back as memory:
+
+![RD-Agent factor-mining cycle](images/rdagent-cycle.png)
+
+**Nested loops** — the outer R&D loop (RDLoop), the inner code-writing evolution
+loop (CoSTEER, `max_loop=10`: write → multi-critic review → fix), and the 3-layer
+LLM call stack (business → APIBackend cache/retry → LiteLLM → DeepSeek):
+
+![RD-Agent nested loops and LLM call stack](images/rdagent-loop.png)
+
 ## Results (CSI300, OOS test 2017-01 — 2020-08, excess return **with cost**)
 
 | Experiment | IC | RankIC | ICIR | RankICIR | Ann.Return | IR | MaxDD |
